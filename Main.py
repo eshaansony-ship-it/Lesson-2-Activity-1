@@ -1,6 +1,18 @@
-print("Eshaan Sony" )
-print(67)
-print("hello\nworld")
-print("hello",end="!" )
-print(4+5)
-    
+v = 4
+w = 5
+x = 8
+y = 2
+z = 0
+z = (v + w ) * x/y 
+print(" value of (v + w) * x/y is ", z )
+
+
+
+name = "alex"
+age = 0
+
+if name == "alex" or name == "john" and age >=2 :
+    print("Hello! Welcome.")
+else:
+    print("Good Bye!!")
+ 
